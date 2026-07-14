@@ -2,12 +2,6 @@
 
 A responsive Netflix Landing Page Clone built using **HTML5** and **CSS3**.
 
-## 📸 Preview
-
-<img src="preview.png" alt="Netflix Clone Preview">
-
-> Add a screenshot of your project and rename it to **preview.png**
-
 ---
 
 # 🚀 Features
