@@ -128,8 +128,7 @@ Open index.html in your browser
 **Niloy Goswami**
 
 GitHub:
-https://github.com/yourusername
-
+git clone https://github.com/niloy2004/netflix-clone.git
 ---
 
 # ⭐ Support
